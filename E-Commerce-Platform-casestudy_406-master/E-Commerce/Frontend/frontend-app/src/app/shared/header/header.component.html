@@ -1,0 +1,14 @@
+<nav>
+<a routerLink="/">Products</a>
+<a routerLink="/cart">Cart</a>
+<a routerLink="/wishlist">Wishlist</a>
+<a routerLink="/orders">Orders</a>
+<a routerLink="/profile">Profile</a>
+<a routerLink="/admin/products">Admin</a>
+
+<input [(ngModel)]="search" placeholder="Global Search">
+<button (click)="go()">Search</button>
+
+<button (click)="logout()">Logout</button>
+</nav>
+<hr>

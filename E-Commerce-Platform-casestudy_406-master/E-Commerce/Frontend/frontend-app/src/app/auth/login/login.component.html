@@ -1,0 +1,25 @@
+<h2>Login</h2>
+
+<form [formGroup]="form" (ngSubmit)="login()">
+
+<input formControlName="email" placeholder="Email">
+<div *ngIf="form.controls.email.touched && form.controls.email.invalid" style="color:red">
+Enter valid email
+</div>
+<br>
+
+<input type="password" formControlName="password" placeholder="Password">
+<div *ngIf="form.controls.password.touched && form.controls.password.invalid" style="color:red">
+Password min 6 chars
+</div>
+<br>
+
+<button type="submit">Login</button>
+
+</form>
+
+<div *ngIf="error" style="color:red">
+{{error}}
+</div>
+
+<a routerLink="/register">Register</a>

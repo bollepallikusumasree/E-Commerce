@@ -1,0 +1,13 @@
+<h3>Reviews</h3>
+
+<h4 *ngIf="reviews.length>0">
+Average Rating: {{avg}}
+</h4>
+
+<div *ngFor="let r of reviews">
+  Rating: {{r.rating}} - {{r.comment}}
+</div>
+
+<input [(ngModel)]="rating" type="number">
+<input [(ngModel)]="comment">
+<button (click)="submit()">Add Review</button>

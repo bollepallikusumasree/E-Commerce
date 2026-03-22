@@ -1,0 +1,6 @@
+<h2>Wishlist</h2>
+
+<div *ngFor="let w of items">
+  Product: {{w.productId}}
+  <button (click)="remove(w.id)">Remove</button>
+</div>

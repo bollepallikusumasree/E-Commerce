@@ -1,0 +1,22 @@
+<h2>Products</h2>
+
+<input [(ngModel)]="search" (input)="load()" placeholder="Search">
+<input [(ngModel)]="minPrice" placeholder="Min Price">
+<input [(ngModel)]="maxPrice" placeholder="Max Price">
+
+<select [(ngModel)]="category">
+<option value="">All</option>
+<option>Electronics</option>
+<option>Clothing</option>
+<option>Home</option>
+</select>
+
+<button (click)="load()">Filter</button>
+<button (click)="prev()">Prev</button>
+<button (click)="next()">Next</button>
+
+<div *ngFor="let p of products">
+<a [routerLink]="['/product',p.id]">
+{{p.name}} - {{p.price}}
+</a>
+</div>

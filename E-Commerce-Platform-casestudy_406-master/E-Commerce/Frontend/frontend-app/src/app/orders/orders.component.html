@@ -1,0 +1,16 @@
+<h2>Orders</h2>
+
+<div *ngFor="let o of orders">
+
+  Order #{{o.id}} -
+  {{o.status}} -
+  {{o.total}}
+
+  <div *ngFor="let i of o.OrderItems">
+    Product ID: {{i.productId}} |
+    Qty: {{i.qty}}
+  </div>
+
+  <button (click)="cancel(o.id)">Cancel</button>
+
+</div>

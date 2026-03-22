@@ -1,0 +1,8 @@
+<div *ngIf="product">
+  <h2>{{product.name}}</h2>
+  <p>{{product.description}}</p>
+  <h3>{{product.price}}</h3>
+  <button (click)="addToCart()">Add to Cart</button>
+  <button (click)="addToWishlist()">Wishlist</button>
+  <app-review [productId]="product.id"></app-review>
+</div>

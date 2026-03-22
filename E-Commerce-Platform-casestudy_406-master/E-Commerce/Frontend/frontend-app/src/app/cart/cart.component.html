@@ -1,0 +1,11 @@
+<h2>Cart</h2>
+
+<div *ngFor="let c of cart">
+  Product: {{c.productId}}
+  Qty:
+  <input [(ngModel)]="c.qty" type="number">
+  <button (click)="update(c)">Update</button>
+  <button (click)="remove(c.id)">Remove</button>
+</div>
+
+<a routerLink="/checkout">Proceed to Checkout</a>

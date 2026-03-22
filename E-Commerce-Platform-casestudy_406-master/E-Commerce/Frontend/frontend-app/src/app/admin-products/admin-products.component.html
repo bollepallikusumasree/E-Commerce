@@ -1,0 +1,16 @@
+<h2>Admin Products</h2>
+
+<input [(ngModel)]="form.name" placeholder="Name">
+<input [(ngModel)]="form.price" placeholder="Price">
+<input [(ngModel)]="form.category" placeholder="Category">
+<input [(ngModel)]="form.stock" placeholder="Stock">
+
+<button (click)="save()">Save</button>
+
+<hr>
+
+<div *ngFor="let p of products">
+  {{p.name}} - {{p.price}}
+  <button (click)="edit(p)">Edit</button>
+  <button (click)="delete(p.id)">Delete</button>
+</div>

@@ -1,0 +1,18 @@
+<h2>Checkout</h2>
+
+<div *ngFor="let c of cart">
+ {{c.Product.name}} |
+ Qty: {{c.qty}} |
+ Price: {{c.Product.price}}
+</div>
+
+<h3>Total: {{total}}</h3>
+
+<input [(ngModel)]="address" placeholder="Shipping Address">
+
+<select [(ngModel)]="paymentMethod">
+  <option value="COD">Cash on Delivery</option>
+  <option value="CARD">Card</option>
+</select>
+
+<button (click)="placeOrder()">Pay & Place Order</button>

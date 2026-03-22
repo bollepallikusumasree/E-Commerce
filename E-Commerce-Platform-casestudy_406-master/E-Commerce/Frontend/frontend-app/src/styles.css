@@ -1,0 +1,78 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* GENERAL LAYOUT */
+
+body{
+  font-family: Arial;
+  margin:0;
+  padding:0;
+}
+
+nav{
+  display:flex;
+  flex-wrap:wrap;
+  background:#333;
+  padding:10px;
+}
+
+nav a{
+  color:white;
+  margin:5px;
+  text-decoration:none;
+}
+
+input, button{
+  padding:5px;
+  margin:5px;
+}
+
+/* PRODUCT LIST GRID */
+
+.product{
+  border:1px solid #ccc;
+  padding:10px;
+  margin:10px;
+}
+
+/* FOOTER */
+
+.footer{
+  text-align:center;
+  padding:15px;
+  background:#f2f2f2;
+}
+
+/* -------- RESPONSIVE DESIGN -------- */
+
+/* Tablet */
+
+@media (max-width:768px){
+
+  nav{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .product{
+    width:100%;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width:480px){
+
+  nav a{
+    font-size:14px;
+  }
+
+  input{
+    width:90%;
+  }
+
+  button{
+    width:90%;
+  }
+
+}

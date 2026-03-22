@@ -1,0 +1,8 @@
+<h2>Profile</h2>
+
+<input [(ngModel)]="user.name" placeholder="Name" required>
+<input [(ngModel)]="user.phone" placeholder="Phone" required>
+<input [(ngModel)]="user.address" placeholder="Address" required>
+
+<button (click)="save()">Update</button>
+<a routerLink="/change-password">Change Password</a>

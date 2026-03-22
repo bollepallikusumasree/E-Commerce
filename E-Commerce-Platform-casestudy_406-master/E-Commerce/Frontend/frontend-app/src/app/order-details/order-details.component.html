@@ -1,0 +1,15 @@
+<h2>Order Details</h2>
+
+<div *ngIf="order">
+
+ Order #{{order.id}} <br>
+ Status: {{order.status}} <br>
+ Total: {{order.total}} <br>
+ Address: {{order.address}}
+
+ <div *ngFor="let i of order.OrderItems">
+   Product ID: {{i.productId}} |
+   Qty: {{i.qty}}
+ </div>
+
+</div>
